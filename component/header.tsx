@@ -17,7 +17,7 @@ const Header = () => {
         <div className="flex justify-between items-center py-4">
           <div className="flex items-center space-x-2">
         <Image 
-        src={"/logo.jpg"}
+        src={"/ROYAL_PURITAN_FOUNDATION_logo.jpg"}
         alt='The Logo Of The Best Purity Foundation(Royal Puritan Foundation)'
         height={60}
         width={60}
